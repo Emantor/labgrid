@@ -139,7 +139,7 @@ class StepLogger:
     _serial_logger = None
     _length_limit = 100
 
-    def __attrs_post_init__(self):
+    def __init__(self):
         from warnings import warn
 
         warn(
